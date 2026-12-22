@@ -1,0 +1,249 @@
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+}
+
+.logo {
+    color: #e50914;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.signin {
+    background-color: #e50914;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+
+
+.hero {
+    min-height: 500px;
+
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.75),
+        rgba(0, 0, 0, 0.75)
+    ),
+    url("https://i.pinimg.com/1200x/3b/88/8a/3b888ae33caddd009ea0262a6dace304.jpg");
+   
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    padding: 30px 20px;
+}
+
+.content {
+    max-width: 850px;
+}
+
+.content h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.content p {
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.content h3 {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+
+
+.email-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.email-box input {
+    width: 300px;
+    padding: 15px;
+    border: 1px solid white;
+    border-radius: 4px;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+}
+
+.email-box button {
+    background-color: #e50914;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+
+
+
+.movies {
+    padding: 40px 8%;
+}
+
+.movies h2 {
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.movie-list {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+
+.movie {
+    width: 200px;
+    height: 280px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+
+
+.movie {
+    width: 200px;
+    height: 280px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+
+.movie1 {
+    background-image: url("https://i.pinimg.com/1200x/ef/cc/08/efcc089d885cfbb3d1f7eae282f1d453.jpg");
+}
+
+.movie2 {
+    background-image: url("https://i.pinimg.com/736x/52/01/f1/5201f16d2d1f913efdc06b201ad09e2b.jpg");
+}
+
+.movie3 {
+    background-image: url("https://i.pinimg.com/736x/e8/89/f5/e889f512ed5b7f1ad17a6c375bae54aa.jpg");
+}
+
+.movie4 {
+    background-image: url("https://i.pinimg.com/736x/a3/19/69/a319697386c13cc6d64dff5797de9f5d.jpg");
+}
+.movie5{
+    background-image:url("https://i.pinimg.com/1200x/0b/99/e2/0b99e2d44dfc05b2d9630d51a6fc5a01.jpg");
+}
+.movie6{
+    background-image:url("https://i.pinimg.com/1200x/07/a0/fe/07a0fe99a2792b3d84856aae8a8faece.jpg");
+}
+.movie7{
+    background-image:url("https://i.pinimg.com/736x/6d/60/ac/6d60acdea1c37b32024c2564ce5cead7.jpg");
+}
+.movie8{
+    background-image:url("https://i.pinimg.com/736x/fc/6d/a4/fc6da45dce13717ed4d2234502e8bf90.jpg");
+}
+.movie9{
+    background-image:url("https://i.pinimg.com/736x/02/26/ef/0226efc19731cd6eb998e0dd01d70b8d.jpg");
+}
+.movie10{
+    background-image:url("https://i.pinimg.com/736x/2c/2a/9c/2c2a9c46d48d341d2677a6c634c5a08e.jpgs");
+}
+.movie11{
+    background-image:url("https://i.pinimg.com/736x/51/c5/c8/51c5c8865a6c10f31545e3552481786c.jpg");
+}
+.movie12{
+    background-image:url("https://i.pinimg.com/736x/cc/d9/5f/ccd95fae4e1a2272edda90f7f410a07c.jpg");
+}
+
+
+.movie:hover {
+    transform: scale(1.05);
+}
+
+
+
+
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #999;
+    border-top: 2px solid #333;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 10px;
+}
+
+
+
+
+@media screen and (max-width: 768px) {
+
+    header {
+        padding: 15px 5%;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .hero {
+        min-height: 450px;
+    }
+
+    .content h2 {
+        font-size: 28px;
+    }
+
+    .content p {
+        font-size: 18px;
+    }
+
+    .email-box {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .email-box input {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .movie-list {
+        justify-content: center;
+    }
+
+}
